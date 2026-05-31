@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/IAFahim.Search.TwoPointer.Bench/IAFahim.Search.TwoPointer.Bench.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.Search.TwoPointer/IAFahim.Search.TwoPointer.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/IAFahim.Search.TwoPointer.Tests/IAFahim.Search.TwoPointer.Tests.csproj" />
+  </Folder>
+</Solution>
